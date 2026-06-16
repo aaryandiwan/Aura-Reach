@@ -1,4 +1,4 @@
-# ✉️ AI Cold Email Personalizer
+# ✉️ Aura Reach (AI Cold Email Personalizer)
 
 A SaaS tool that scrapes prospect data (LinkedIn / company websites) and generates hyper-personalised cold emails using GPT-4 with chain-of-thought prompting. Features Stripe billing, async job queues, and a polished Next.js frontend.
 
